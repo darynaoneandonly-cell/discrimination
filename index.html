@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+<meta charset="UTF-8"> 
+<link rel="icon" href="We're Human.png" type="image/x-icon">
+<link rel="stylesheet" href="Style.css" >
+<title> Discrimination </title>
+<body>
+<div class="w3-sidebar w3-bar-block w3-card w3-animate-left" style="display:none" id="leftMenu">
+  <button onclick="closeLeftMenu()" class="w3-bar-item w3-button w3-large" style="font-size: xx-large;"> Close &times;</button>
+  <style> button {
+      background-color: #010711;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      font-size: 5rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+    button:hover {
+      background-color: #901e1e;
+      transform: scale(1.55);
+    }
+    </style>
+
+   <h1 class="#"> <a href="index.html">Home</a> </h1>
+            <h1 class="#"> <a href="arts.html">Scientific Information</a> </h1>
+            <h1 class="#"> <a href="history.html">Personal Experiences</a> </h1>
+            <h1 class="#"> <a href="references.html">References</a> </h1>
+</div>
+
+<div class="w3-sidebar w3-bar-block w3-card w3-animate-right" style="display:none;right:0;" id="rightMenu">
+  <button onclick="closeRightMenu()" class="w3-bar-item w3-button w3-large">Close &times;</button>
+  <h1 class="#"> <a href="index.html">Home</a> </h1>
+            <h1 class="#"> <a href="arts.html">Scientific Information</a> </h1>
+            <h1 class="#"> <a href="history.html">Personal Experiences</a> </h1>
+            <h1 class="#"> <a href="references.html">References</a> </h1>
+</div>
+
+<div class="w3-teal">
+  <button class="w3-button w3-teal w3-xlarge w3-left" onclick="openLeftMenu()">&#9776;</button>
+  <button class="w3-button w3-teal w3-xlarge w3-right" onclick="openRightMenu()">&#9776;</button>
+</div>
+     
+<script>
+function openLeftMenu() {
+  document.getElementById("leftMenu").style.display = "block";
+}
+
+function closeLeftMenu() {
+  document.getElementById("leftMenu").style.display = "none";
+}
+
+function openRightMenu() {
+  document.getElementById("rightMenu").style.display = "block";
+}
+
+function closeRightMenu() {
+  document.getElementById("rightMenu").style.display = "none";
+}
+</script>
+    <div class="hero-image">
+        <div class="hero-text">
+          <h1 style="font-size:70px"> <Strong> The Hidden Truth of Discrimination </Strong> </h1>
+          <p style="font-size: 40px"><em> One third of teenagers around the world have experienced discrimination. </em></p>
+        </div>
+    </div>
+
+    <div class="R1_IR" style="overflow: auto;">    
+        <p>
+        <img class="img_right" src="Home Page.png" alt="Race does not matter" width="200" height="200">
+        <hr>
+        ...
+        </p>
+    </div>
+
+
+<hr>
+<div class="img-hover-zoom--zoom-n-rotate">
+    <img src="Racism Is Not The Way.png" alt="Racism Is Not The Way" width="200" height="300"> 
+    <img class="img_middle" src="Humans.png" alt="We're only human after all" width="350" height="300"> 
+    <img class="img_left" src="Educating.png" alt="Right Aligned Image" width="400" height="300"> 
+    <img class="img_left" src="Strong.png" alt="Right Aligned Image" width="400" height="300"> 
+</div> 
+<hr>
+<p id="myfooter">
+&lt;&lt;&lt; &copy; <a href=" mailto:notworking@school.org">Dr. Dare</a> &gt; &gt; &gt;
+</p>
+</body>
+</head>
+</html>
